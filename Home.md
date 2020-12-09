@@ -7,6 +7,8 @@
   > https://www.baeldung.com/egit
 
   > https://www.vogella.com/tutorials/EclipseGit/article.html
+  
+  > https://www.baeldung.com/egit
 
 * Packaging Applications: https://docs.oracle.com/javaee/6/tutorial/doc/bnaby.html
 
