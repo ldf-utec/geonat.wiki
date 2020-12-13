@@ -1,6 +1,7 @@
 # Documentación del proyecto
 
 ## Links de interés
+* Muy buena web sobre Java: https://kodejava.org/
 * Uso avanzado de Enums: http://raulavila.com/2015/02/enums-java/
 
 * Uso de EGit: 
