@@ -12,6 +12,8 @@
   >      }` 
   > Fuente:  https://stackoverrun.com/es/q/2202047
 
+***
+
 
 * Uso de EGit: 
   > https://www.baeldung.com/egit
@@ -19,6 +21,10 @@
   > https://www.vogella.com/tutorials/EclipseGit/article.html
   
   > https://www.baeldung.com/egit
+
+  > Deshacer cambios https://www.atlassian.com/es/git/tutorials/undoing-changes
+
+***
 
 * Packaging Applications: https://docs.oracle.com/javaee/6/tutorial/doc/bnaby.html
 
